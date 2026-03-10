@@ -1,0 +1,6 @@
+@waterProject.API_HostAddress = http://localhost:5067
+
+GET {{waterProject.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
